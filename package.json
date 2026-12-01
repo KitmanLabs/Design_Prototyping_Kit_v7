@@ -61,7 +61,7 @@
   },
   "devDependencies": {
     "@anthropic-ai/sdk": "^1.4.0",
-    "@figma/code-connect": "^2.1.0",
+    "@figma/code-connect": "^2.1.1",
     "@storybook/addon-links": "^10.6.5",
     "@storybook/react-vite": "^10.6.5",
     "@testing-library/dom": "^10.4.1",
